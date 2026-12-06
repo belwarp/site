@@ -930,6 +930,43 @@ a:focus-visible {
 }
 
 
+.chapter--switchmas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding: 12vh var(--page-pad);
+}
+
+.chapter--switchmas .poster {
+  flex: 1 1 20rem;
+  width: 100%;
+  max-width: 32rem;
+}
+
+.chapter--switchmas .poster img {
+  height: auto;
+}
+
+.switchmas__details {
+  flex: 1 1 22rem;
+  min-width: 0;
+  max-width: 42rem;
+}
+
+.switchmas__details .chapter__title {
+  font-size: clamp(2.25rem, 6vw, 6rem);
+  line-height: 0.9;
+  white-space: normal;
+}
+
+.switchmas__details .event__action {
+  margin: 2rem 0 0;
+  font-size: clamp(2.25rem, 6vw, 6rem);
+}
+
+
 /* ============================================================
    SUPPORT / FUNDING POSTER
    ============================================================ */
@@ -1383,13 +1420,11 @@ a:focus-visible {
   }
 
   [data-card] {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: min(56vw, 420px);
-    aspect-ratio: 4 / 5;
-    transform-origin: center;
-    will-change: transform;
+    position: static;
+    justify-self: center;
+    max-width: 100%;
+    transform: none !important;
+    will-change: auto;
   }
 }
 
