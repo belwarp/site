@@ -14,6 +14,7 @@ module.exports = merge(common, {
       patterns: [
         { from: 'assets', to: 'assets', globOptions: { ignore: ['**/.DS_Store'] } },
         { from: 'tickets', to: 'tickets' },
+        { from: 'midwinter', to: 'midwinter' },
         { from: 'js/vendor', to: 'js/vendor' },
         { from: 'styles.css' },
         { from: 'favicon*.png' },
